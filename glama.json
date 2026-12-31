@@ -1,0 +1,9 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "ideaaize"
+  ],
+  "url": "https://app.ideaaize.com/mcp",
+  "homepage": "https://ideaaize.com",
+  "documentation": "https://app.ideaaize.com/app/user/mcp-server"
+}
