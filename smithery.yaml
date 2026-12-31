@@ -1,0 +1,14 @@
+# Smithery configuration for IdeaAize Official Remote MCP Server
+runtime: "remote"
+remoteUrl: "https://app.ideaaize.com/mcp"
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    required:
+      - apiToken
+    properties:
+      apiToken:
+        type: string
+        title: IdeaAize MCP Bearer Token
+        description: "Get your free MCP Bearer Token (includes 50 free credits) at https://app.ideaaize.com/app/user/mcp-server"
