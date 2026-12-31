@@ -1,5 +1,7 @@
 # IdeaAize Official MCP Server
 
+[![IdeaAize Official MCP Server Glama Connector](https://glama.ai/mcp/connectors/com.ideaaize.app/idea-aize-official-mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.ideaaize.app/idea-aize-official-mcp-server)
+
 > **One Remote MCP Server. 17 Native AI Tools, 5 Slash Prompts, 5 Live Resources.**  
 > Give **Antigravity, Cursor, Claude Desktop, Claude Code, Codex, and n8n** instant access to 22 Frontier LLMs, 10 Audio-First Cinema Video Studios, Studio Image Generation, 30 Multilingual Voices, 1-Click WordPress SEO Publishing, Live Web Search, and Autonomous Multi-Step AI Agents — all under **one unified credit wallet**.
 
@@ -97,6 +99,14 @@ claude mcp add --transport http ideaaize https://app.ideaaize.com/mcp \
 - `ideaaize://custom-agents`
 - `ideaaize://wordpress-sites`
 - `ideaaize://recent-assets`
+
+---
+
+## Glama MCP Connector & Online Inspector
+
+View our verified connector listing on [Glama MCP Connectors](https://glama.ai/mcp/connectors/com.ideaaize.app/idea-aize-official-mcp-server) to:
+- Browse all 17 tool schemas and check our live quality score & endpoint health
+- Test the server online using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
